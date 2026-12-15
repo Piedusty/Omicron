@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup>
+<OutputType>WinExe</OutputType>
+<TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+<UseWindowsForms>true</UseWindowsForms>
+<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+<ApplicationIcon>omicron.ico</ApplicationIcon>
+<AssemblyName>Omicron</AssemblyName>
+<Nullable>enable</Nullable>
+</PropertyGroup>
+<ItemGroup>
+<Content Include="omicron.ico">
+<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+</Content>
+</ItemGroup>
+</Project>
